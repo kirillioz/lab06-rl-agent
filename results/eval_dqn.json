@@ -1,0 +1,7 @@
+{
+  "algo": "dqn",
+  "env": "CartPole-v1",
+  "episodes": 20,
+  "mean_reward": 94.05,
+  "std_reward": 3.5422450508117023
+}
